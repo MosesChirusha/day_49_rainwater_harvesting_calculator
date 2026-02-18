@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rainwater Harvesting Calculator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Rainwater Harvesting Calculator</h1>
+  <p class="subtitle">Estimate how much rainwater you can collect from your roof</p>
+
+  <div class="card">
+    <label>Roof Area (square meters)</label>
+    <input type="number" id="roofArea" placeholder="e.g. 120">
+
+    <label>Average Rainfall (mm per month)</label>
+    <input type="number" id="rainfall" placeholder="e.g. 80">
+
+    <label>Collection Efficiency (%)</label>
+    <input type="number" id="efficiency" value="85">
+
+    <label>Household Size (people)</label>
+    <input type="number" id="people" placeholder="e.g. 5">
+
+    <button onclick="calculate()">Calculate Harvest</button>
+  </div>
+
+  <div id="results" class="results hidden">
+    <h2>Results</h2>
+    <p id="liters"></p>
+    <p id="dailyUse"></p>
+    <p id="daysCovered"></p>
+    <p id="tankSize"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
